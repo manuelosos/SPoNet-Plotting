@@ -1,0 +1,20 @@
+[project]
+name = "sponet-plotting"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "MUrban", email = "manuel.urban@uni-bayreuth.de" }
+]
+requires-python = ">=3.12"
+dependencies = [
+    "matplotlib>=3.10.7",
+    "numba>=0.63.1",
+    "numpy>=2.3.5",
+    "pytest>=9.0.2",
+    "sponet>=2.8.0",
+]
+
+[build-system]
+requires = ["uv_build>=0.9.17,<0.10.0"]
+build-backend = "uv_build"
